@@ -1,0 +1,36 @@
+body {
+  width: 400px;
+  margin: 0;
+  font-family: system-ui;
+  background: #12131a;
+  color: white;
+}
+
+#search {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  outline: none;
+  background: #1a1b23;
+  color: white;
+  font-size: 14px;
+}
+
+.result {
+  padding: 8px 10px;
+  cursor: pointer;
+  border-bottom: 1px solid #222;
+}
+
+.result:hover, .selected {
+  background: #2a2c3a;
+}
+
+.title {
+  font-size: 13px;
+}
+
+.url {
+  font-size: 11px;
+  color: #888;
+}

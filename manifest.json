@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Search Switcher",
+  "version": "1.0",
+  "description": "Search and switch between open tabs quickly.",
+  "permissions": ["tabs"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "commands": {
+    "open-popup": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+K",
+        "mac": "Command+Shift+K"
+      },
+      "description": "Open tab search"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
